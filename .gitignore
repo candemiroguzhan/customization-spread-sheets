@@ -1,0 +1,28 @@
+# Excel Files
+*.xls
+*.xlsx
+*.xlsm
+*.xlt
+*.xltx
+*.xltm
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Office temporary files
+~$*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
